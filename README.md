@@ -7,6 +7,8 @@ workspace library.
 
 [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=PSivaMallikarjun/Hologram_AI&branch=main&mainModule=app.py)
 
+**Live app:** [Open LumaSpace Hologram Campaign Studio](https://psivamallikarjun-hologram-ai-app-edw8tr.streamlit.app/)
+
 ## What it does
 
 - Builds a campaign from the brand, product, audience, objective, tone, offer,
